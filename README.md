@@ -268,27 +268,14 @@ Based on the 14-day forecast for India, the following data-driven recommendation
 PRCP-1023-JohnsHopkinsCovid19/
 │
 ├── PRCP-1023-JohnsHopkinsCovid19.ipynb   # Main Jupyter Notebook
-├── PRCP-1023-JohnsHopkinsCovid19.docx    # Project documentation
 ├── README.md                              # This file
 ├── covid-19.zip                           # Compressed project archive
 │
-├── data/
-│   └── dataset/
-│       ├── time_series_covid19_confirmed_global.csv
-│       ├── time_series_covid19_deaths_global.csv
-│       └── time_series_covid19_recovered_global.csv
-│
-└── outputs/
-    ├── processed_covid_data.csv           # Cleaned & merged long-format dataset
-    ├── global_trends.png                  # Cumulative global trends chart
-    ├── global_daily_trends.png            # Daily new cases global chart
-    ├── top_countries.png                  # Top countries bar chart
-    ├── forecast_comparison.png            # Cumulative forecast comparison
-    ├── forecast_comparison_daily.png      # Daily forecast comparison
-    ├── future_forecast.png                # 14-day future cumulative forecast
-    ├── future_forecast_daily.png          # 14-day future daily forecast
-    ├── future_forecast.html               # Interactive future forecast
-    └── validation_forecast.html           # Interactive validation forecast
+└── data/
+    └── dataset/
+        ├── time_series_covid19_confirmed_global.csv
+        ├── time_series_covid19_deaths_global.csv
+        └── time_series_covid19_recovered_global.csv
 ```
 
 ---
